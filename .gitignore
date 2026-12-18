@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+.a0lite/
+.venv/
+
+# Local A0 Lite checkout used for compatibility tests
+/a0lite/

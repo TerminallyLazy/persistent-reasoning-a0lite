@@ -1,0 +1,9 @@
+{
+  "name": "terminallylazy/persistent_reasoning",
+  "title": "Persistent Reasoning",
+  "description": "Opt into a 24-hour reasoning budget for GPT-6.3 Astra on OpenAI Responses or Codex. Can increase usage and cost.",
+  "categories": ["reasoning"],
+  "version": "0.1.0",
+  "a0lite": ">=0.10.1,<1",
+  "disabled": true
+}
